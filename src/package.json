@@ -1,6 +1,7 @@
 {
   "name": "com.woa.logger",
-  "version": "1.6.0",
+  "version": "2.0.0",
+  "license": "MIT",
   "dependencies": {
     "org.nuget.zlogger": "2.5.10",
     "org.nuget.zstring": "2.6.0"
@@ -10,8 +11,9 @@
     "url": "https://github.com/woaaue"
   },
   "keywords": [
-    "Logs",
-    "Logger"
+    "logs",
+    "logger",
+    "interpolated strings"
   ],
   "displayName": "Woa Logger",
   "description": "Lightweight logs service"
