@@ -13,7 +13,7 @@ namespace Woa.Logger
         public DebugLogInterpolatedStringHandler(
             int literalLength,
             int formattedCount,
-            ILoggerService logger,
+            ILogLevelLoggerService logger,
             out bool enabled)
         {
             _core = new LogInterpolatedStringHandlerCore(
