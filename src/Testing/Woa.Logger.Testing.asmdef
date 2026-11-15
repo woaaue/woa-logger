@@ -1,0 +1,24 @@
+{
+    "name": "Woa.Logger.Testing",
+    "rootNamespace": "Woa.Logger.Testing",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "WOA_TEST_FRAMEWORK"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.test-framework",
+            "expression": "1.1.0",
+            "define": "WOA_TEST_FRAMEWORK"
+        }
+    ],
+    "noEngineReferences": false
+}
